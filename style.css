@@ -28,6 +28,9 @@ th,td{border:1px solid #ebcdbb;padding:8px 10px;text-align:left;vertical-align:t
 .prog{background:#fff;border:1px solid #eed3c3;border-radius:12px;padding:4px 16px 12px;margin:18px 0}.prog h2{border-left:0;padding-left:0;color:#8f2f17;margin-top:12px}
 .prog dt{font-weight:700;color:#2f2a28;margin-top:8px}.prog dd{margin:2px 0 0 0}
 .steps li{margin:8px 0}
+.fund{display:inline-block;font-size:16px;font-weight:700;border-radius:8px;padding:0 10px;margin:0 2px;line-height:1.7;vertical-align:middle;white-space:nowrap}
+.f-a{background:#b8432a;color:#fff}.f-b{background:#e8902e;color:#2d2522}.f-c{background:#2f2a28;color:#fff}.f-d{background:#fff;color:#2d2522;border:2px dashed #5b4a44}
+dl.prog dt{margin-top:10px}
 details{background:#fff;border:1px solid #eed3c3;border-radius:10px;padding:8px 14px;margin:8px 0}summary{cursor:pointer;font-weight:700;color:#8f2f17;min-height:44px;display:flex;align-items:center}
 .consult{display:flex;flex-wrap:wrap;gap:10px;align-items:center;background:#fff3e8;border:1px solid #efb38c;border-radius:12px;padding:12px 16px;margin:28px 0 0}
 .btn{display:inline-flex;align-items:center;min-height:44px;padding:8px 16px;border-radius:10px;background:#b8432a;color:#fff;text-decoration:none;font-weight:700}.btn:hover{background:#8f2f17;color:#fff}.btn.alt{background:#2f2a28}

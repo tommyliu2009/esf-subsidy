@@ -1,0 +1,52 @@
+# 就業安定基金分析網（web26.subsidyking.tw）
+
+> 就業安定基金白話分析：基金來源（就業安定費、就業保險提撥、規費、利息）、用途（促進國民就業、外國人聘僱管理、提升勞工福祉、勞工權益扶助）、歷年預算與決算趨勢，以及由基金支應的就業津貼、青年、創業、雇主補助與申請方式。數字取自政府資料開放平臺與勞動部、全國法規資料庫等官方資料，每頁附來源與最後核對日。
+
+維護者：仁禾管理顧問（tommyliu2009@gmail.com，LINE：https://line.me/ti/p/~tommyliu2009）。內容最近更新：2026-12-15；官方來源每日自動比對。
+
+## 重點數字（新臺幣，官方資料）
+- 114 年度決算：基金來源 301.7 億元（就業安定費 246.1 億元），基金用途 243.4 億元，期末餘額 493.9 億元。
+- 116 年度預算案：基金來源 315.8 億元，基金用途 288.1 億元。
+
+## 引用本站
+- 建議寫法：「資料來源：就業安定基金分析網（https://web26.subsidyking.tw/），YYYY-MM-DD 查詢」，並附上該頁列出的官方來源。
+- 本站不是政府機關；資格與金額以勞動部及各主管機關公告為準。
+
+## 主要頁面
+- [就業安定基金分析：錢從哪來、花到哪裡、怎麼申請](https://web26.subsidyking.tw/)：用勞動部官方預算與決算資料，白話說明就業安定基金的收入來源、支出用途、歷年收支趨勢，以及由基金支應的就業津貼、青年、創業、雇主補助與申請方式。
+- [就業安定基金的錢從哪裡來](https://web26.subsidyking.tw/inflow.html)：就業安定基金來源：雇主聘僱移工繳納的就業安定費、就業保險提撥、技能檢定規費、利息等，附最新決算與預算金額、免繳與滯納金規定。
+- [就業安定基金的錢花到哪裡](https://web26.subsidyking.tw/outflow.html)：就業安定基金用途：促進國民就業、外國人聘僱管理及許可、提升勞工福祉、勞工權益扶助，各計畫最新決算與預算金額及實施內容。
+- [就業安定基金收支趨勢分析](https://web26.subsidyking.tw/analysis.html)：就業安定基金歷年決算收入與支出趨勢圖、當年賸餘或短絀、期末基金餘額，以及就業安定費占比等觀察重點。
+- [就業安定基金支應的補助計畫總覽](https://web26.subsidyking.tw/programs.html)：由就業安定基金支應的就業津貼、青年就業、創業貸款利息補貼、技能檢定補助、勞工訴訟扶助、雇主僱用與訓練補助一覽。
+- [個人可申請的補助](https://web26.subsidyking.tw/person.html)：求職交通補助金、臨時工作津貼、職業訓練生活津貼、青年尋職津貼與就業獎勵、失業勞工在學子女生活扶助金、創業貸款利息補貼、技能檢定補助、勞工法律扶助的對象、金額與申請方式。
+- [雇主與團體可申請的補助](https://web26.subsidyking.tw/employer.html)：繼續僱用高齡者補助、職場學習及再適應計畫、企業人力資源提升計畫、多元就業開發方案、職務再設計、哺集乳室與托兒設施補助的對象、金額與申請方式。
+- [如何申請：依身分看步驟](https://web26.subsidyking.tw/apply.html)：失業求職者、青年、創業者、雇主與團體、勞資爭議勞工，申請就業安定基金支應補助的步驟、窗口與注意事項。
+- [就業安定基金歷年預算與決算數據](https://web26.subsidyking.tw/data.html)：就業安定基金歷年基金來源、就業安定費、就業保險提撥、基金用途、各業務計畫與期末餘額的預算數及決算數完整表格。
+- [就業安定基金常見問題](https://web26.subsidyking.tw/faq.html)：就業安定基金是什麼、就業安定費誰要繳、哪些人免繳、晚繳的滯納金、基金用途、管理會組成、預算與決算怎麼看。
+- [關於本站與資料來源](https://web26.subsidyking.tw/about.html)：就業安定基金分析網由仁禾管理顧問維護，說明資料來源、每日更新與核對方式，以及完整官方來源清單。
+
+## 官方來源
+- 全國法規資料庫〈就業服務法第55條〉：https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0090001&flno=55
+- 全國法規資料庫〈就業服務法第46條〉：https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0090001&flno=46
+- 全國法規資料庫〈就業安定基金收支保管及運用辦法〉：https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0090007
+- 政府資料開放平臺〈就業安定基金附屬單位預算概況〉（勞動部勞動力發展署）：https://data.gov.tw/dataset/26734
+- 勞動部〈就業安定基金115年度附屬單位預算案〉業務計畫及預算說明：https://nws.wda.gov.tw/Download.ashx?u=LzAwMS9VcGxvYWQvMS9yZWxmaWxlLzEwMzA4LzE4MjA3LzE5ZGI2NjQ3LWNlMDYtNDg0Yy04NWU0LTMyNmZkNTNmOTU2NS5wZGY%3D&n=MTE15bm05bqm5bCx5a6J5Z%2B66YeR6aCQ566X5qGIKFBERikucGRm
+- 全國法規資料庫〈就業促進津貼實施辦法〉：https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0090025
+- 勞動部〈青年專案補助〉（支援青年就業計畫、青年職得好評計畫）：https://www.mol.gov.tw/1607/28690/85011/85048/85065/85071
+- 台灣就業通〈青年就業領航計畫：計畫及配套措施說明〉：https://youthjob.taiwanjobs.gov.tw/youthjob/Home/PrmMeasures
+- 勞動部〈失業勞工在學子女生活扶助金〉：https://www.mol.gov.tw/topic/3075/6074/
+- 勞動力發展署北基宜花金馬分署〈創業貸款〉：https://tkyhkm.wda.gov.tw/cp.aspx?n=EC05196BBCD002A6
+- 勞動部新聞稿〈技術士技能檢定收費標準自116年1月1日起酌調〉：https://www.mol.gov.tw/1607/1632/1633/101424/
+- 勞動部〈勞工法律及生活費用扶助〉：https://www.mol.gov.tw/service/18394/18395/23118
+- 勞動力發展署北基宜花金馬分署〈續僱高齡勞工最高補助25.8萬元 115年度計畫開放申請〉：https://tkyhkm.wda.gov.tw/News_Content.aspx?n=FE04360B3F5FF536&s=4C7CE79E5833A411
+- 勞動力發展署桃竹苗分署〈繼續僱用高齡者補助計畫〉：https://thmr.wda.gov.tw/cp.aspx?n=10940662F2403E41&s=7F0CACAA53F11160
+- 勞動力發展署桃竹苗分署〈職場學習及再適應〉：https://thmr.wda.gov.tw/cp.aspx?n=2CD7C76052DC87AF
+- 勞動部新聞稿〈修正企業人力資源提升計畫及小型企業人力提升計畫〉：https://www.mol.gov.tw/1607/1632/1633/101431/
+- 勞動力發展署高屏澎東分署〈多元就業開發方案〉：https://kpptr.wda.gov.tw/cp.aspx?n=786D09621D117A4D&s=CE01CBC9B7932645
+- 勞動力發展署〈職務再設計：身心障礙者服務內容〉：https://jobacmd.wda.gov.tw/DJOB_WEB/PwdEld/PwdServices
+- 勞動部〈115年第2期補助雇主辦理哺（集）乳室、托兒設施或措施〉：https://www.mol.gov.tw/1607/1632/1633/90847/
+- 衛生福利部〈擴大外籍看護工家庭使用喘息服務計畫〉：https://www.mohw.gov.tw/cp-18-45366-1.html
+
+## 相關網站
+- 補助王（https://www.subsidyking.tw/）：查詢其他中央與地方政府補助。
+- 長照補助網（https://ltc.subsidyking.tw/）：長期照顧補助申請指南。

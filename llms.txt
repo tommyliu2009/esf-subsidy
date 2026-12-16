@@ -77,6 +77,17 @@
 - 勞工保險局〈作業基金112年度決算（審定本）〉：https://www.bli.gov.tw/Files/24596
 - 勞工保險局〈作業基金113年度決算（審定本）〉：https://www.bli.gov.tw/Files/24934
 - 政府資料開放平臺〈就業保險給付統計〉與〈就業保險基金運用〉（勞動部勞工保險局、勞動基金運用局）：https://data.gov.tw/dataset/93960
+- 勞工保險局〈102年度附屬單位決算（審定本）〉：https://www.bli.gov.tw/Files/14479
+- 勞工保險局〈103年度附屬單位決算（審定本）〉：https://www.bli.gov.tw/Files/15639
+- 勞工保險局〈作業基金104年度決算（審定本）〉：https://www.bli.gov.tw/Files/16195
+- 勞工保險局〈作業基金105年度決算（審定本）〉：https://www.bli.gov.tw/Files/17181
+- 勞工保險局〈作業基金106年度決算（審定本）〉：https://www.bli.gov.tw/Files/17966
+- 勞工保險局〈作業基金107年度決算（審定本）〉：https://www.bli.gov.tw/Files/20841
+- 勞工保險局〈作業基金108年度決算（審定本）〉：https://www.bli.gov.tw/Files/21471
+- 勞工保險局〈作業基金109年度決算（審定本）〉：https://www.bli.gov.tw/Files/22109
+- 勞工保險局〈作業基金110年度決算（審定本）〉：https://www.bli.gov.tw/Files/22602
+- 勞工保險局〈作業基金114年度決算（審定本）〉：https://www.bli.gov.tw/Files/26362
+- 勞工保險局〈作業基金115年度預算案〉（含就業保險業務）：https://www.bli.gov.tw/Files/25507
 
 ## 相關網站
 - 補助王（https://www.subsidyking.tw/）：查詢其他中央與地方政府補助。
